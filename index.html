@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <!DOCTYPE html>
 <html lang="pt-br">
 
@@ -249,4 +250,257 @@
   <script src="script.js"></script>
 </body>
 
+=======
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portifolio não profissional</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.emailjs.com/sdk/3.11.0/email.min.js"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+  </script>
+  <style>
+    .sidebar {
+      position: fixed;
+      left: 0;
+      top: 70px;
+      width: 350px;
+      height: calc(100vh - 70px);
+      background: #111b21;
+      padding: 20px 0;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      border-right: 1px solid #2a2f32;
+      z-index: 999;
+    }
+
+    .sidebar-title {
+      font-size: 18px;
+      font-weight: bold;
+      padding: 0 20px 15px 20px;
+      margin-bottom: 10px;
+      color: #d1d7db;
+    }
+
+    .sidebar-item {
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      transition: 0.2s;
+      color: #d1d7db;
+    }
+
+    .sidebar-item:hover {
+      background: #202c33;
+    }
+
+    .sidebar-item.active {
+      background: #005c4b;
+      color: #fff;
+    }
+
+    .sidebar-item .ticks {
+      font-size: 15px;
+      opacity: 0.5;
+    }
+
+    .sidebar-item.active .ticks {
+      color: #53bdeb;
+      opacity: 1;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="wa-contact">
+      <img src="imagens/zoio.jpg" class="wa-avatar">
+      <div class="wa-info">
+        <div class="wa-name">Fábio Júnior</div>
+        <div class="wa-status">online</div>
+      </div>
+    </div>
+
+    <nav id="nav_id">
+    </nav>
+  </header>
+
+
+
+  <script>
+    function setActive(el) {
+      document.querySelectorAll('.sidebar-item')
+        .forEach(item => item.classList.remove('active'));
+
+      el.classList.add('active');
+    }
+  </script>
+
+  <section class="chat-section" id="header_inicio">
+    <div class="chat-box">
+
+      <div class="msg sent">
+        <p>Olá! 👋
+          Tudo bem?
+        <p>
+          Estamos entrando em contato em nome do Senac para solicitar, por gentileza, o envio do seu portfólio
+          profissional.
+        </p>
+        O objetivo é conhecer melhor suas qualificações, habilidades, além de analisar alguns dos trabalhos e projetos
+        que você já desenvolveu. Essas informações são importantes para darmos continuidade ao processo e avaliarmos seu
+        perfil com maior precisão.
+        </p>
+        Ficamos no aguardo do material.
+        Caso precise de alguma orientação adicional, estamos à disposição.
+        </p>
+        Atenciosamente,
+        Equipe Senac
+      </div>
+
+      <div class="msg received" id="Projects">
+        <p>Opa, tudo joia? Então, estou desenvolvendo alguns projetos, como impressão 3D,
+          tirando fotos com minha namorada e fazendo algumas coleções que gosto.
+          Vou falar um pouco mais e usar algumas fotos para exemplificar. </p>
+      </div>
+
+      <div class="msg sent">
+        <p>Okay estou interessado prossiga.</p>
+      </div>
+
+      <div class="msg received">
+        <img src="imagens/3d.webp" alt="foto">
+        <p>Como mencionei, estou em um projeto de impressões 3D com mais dois amigos,
+          e nossa ideia é fazer tanto bonecos quanto itens que facilitem o dia a dia,
+          além de sermos uma empresa na região. Como na minha cidade é meio difícil
+          de achar esse tipo de serviço, estamos tentando “surfar” nessa oportunidade.
+          Criamos um Instagram para receber pedidos e postar o que já foi impresso, tanto
+          por encomendas quanto pelas nossas próprias criações: @retrucano.3d. Também estou
+          tentando desenvolver um projeto para encontrar alguém que possa ajudar a reaproveitar
+          o desperdício de filamento, seja a purga ou peças que deram errado, já que é um material
+          que não dá para reutilizar a não ser que você tenha um equipamento específico, que acaba
+          não sendo acessível aqui no Brasil.
+        </p>
+      </div>
+
+      <div class="msg sent">
+        <p>Sim, muito interessante. E sobre o seu projeto de fotografias? Como ele funciona?</p>
+      </div>
+
+      <div class="msg received">
+        <img src="imagens/church.jpg" alt="foto">
+        <p>Eu e minha namorada estamos começando um pequeno negócio de fotografia, oferecendo vários
+          tipos de serviços, como fotos de eventos, casamentos, aniversários, ensaios e muito mais.
+          Estou tentando fazer um site ou um formulário para entender melhor o que o cliente gostaria,
+          como fotos com efeitos, coloração após a edição e o estilo das fotos em geral
+          (como fotos de abraços, com a família, somente da pessoa que nos contratou ou fotos do ambiente).
+          Estamos tentando atender todos os pedidos e agradar ao máximo os clientes.</p>
+      </div>
+
+      <div class="msg sent">
+        <p>Interessante, são áreas bem diferentes, mas que têm bastante público.
+          E quanto às suas coleções, qual seria a sua intenção? </p>
+      </div>
+
+      <div class="msg received">
+        <img src="imagens/cd.avif" alt="foto">
+        <p>Eu comecei a colecionar coisas que gosto, mas que também podem ser interessantes no futuro
+          para quem não teve ou não vai ter um contato tão direto com essa parte — como câmeras, CDs,
+          vinis, videogames, jogos etc. No futuro, eu queria talvez abrir um local como se fosse um
+          museu ou algo assim, ou criar um perfil para mostrar os achados e os momentos que podem ser
+          capturados, além das músicas da época.
+        </p>
+      </div>
+      <div class="msg sent">
+        <p>Sim, é algo que acaba acontecendo bastante hoje, porque muitas coisas são jogadas fora,
+          seja por as pessoas não saberem o valor ou por causa de algum defeito.
+          Mas e sobre você? O que você faz ou já fez?
+        </p>
+      </div>
+
+      <div class="msg received">
+        <p>Eu sou Fábio José Cardoso Júnior, ou tuc4no, tenho 20 anos e, no momento, estou fazendo
+          curso de T.I. e inglês. Formei na escola em 2023 e tirei minha carteira de direção.
+          Já trabalhei em uma loja de venda e manutenção de celulares, mas precisei sair para dedicar
+          um ano aos estudos. Agora já estou em busca de outro trabalho que consiga encaixar com meus
+          horários de estudo. Gosto bastante de testar coisas novas conforme elas vão surgindo, para
+          estar sempre aprendendo e me desafiando.
+        </p>
+      </div>
+      <div class="msg sent" id="AboutMe">
+        <p>Lá vai uma pergunta clássica: quais são suas qualidades?</p>
+      </div>
+      <div class="msg received">
+        <p>Gosto bastante de fazer as coisas de forma bem feita e o quanto antes, para não passar
+          aperto ou deixar tudo para cima da hora. Gosto de organizar as coisas e sempre ser o mais
+          prático possível. Hoje em dia, sou muito sociável e busco sempre aprender mais.</p>
+      </div>
+      <div class="msg sent">
+        <p>Muito bom, você tem boas ideias e projetos bem promissores. Você tem alguma forma de contato,
+          como redes sociais ou algo assim?</p>
+      </div>
+
+      <div class="msg received" id="Contact">
+        <p>Claro! Você pode me encontrar nas seguintes redes sociais:</p>
+        Instagram pessoal: @tuc4no</p>
+        Instagram de Impressoes 3D : @retrucano.3d </p>
+        LinkedIn: https://www.linkedin.com/in/tuc4no</p>
+        E-mail: senacfabio69@gmail.com</p>
+        E no fim do site tem um formulario de contato também.</p>
+      </div>
+
+
+  </section>
+
+  <div class="sidebar">
+    <h2 class="sidebar-title">Menu</h2>
+
+    <div class="sidebar-item active">
+      <p><a href="#header_inicio">Início</a></p>
+      <span class="ticks">✓✓</span>
+    </div>
+
+    <div class="sidebar-item active">
+      <p><a href="#Projects">Projetos</a></p>
+      <span class="ticks">✓✓</span>
+    </div>
+
+    <div class="sidebar-item active">
+      <p><a href="#AboutMe">Sobre mim</a></p>
+      <span class="ticks">✓✓</span>
+    </div>
+
+    <div class="sidebar-item active">
+      <p><a href="#Contact">Contato</a></p>
+      <span class="ticks">✓✓</span>
+    </div>
+  </div>
+
+  <section id="contato" class="contato">
+    <h2>Fale Conosco</h2>
+    <form id="contact-form">
+      <input type="text" name="name" placeholder="Seu nome" required>
+      <input type="email" name="email" placeholder="Seu e-mail" required>
+      <textarea name="message" placeholder="Sua mensagem" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+
+  </section>
+
+  <footer>
+    <p>© 2025 VAPVAP - Todos os direitos reservados</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+>>>>>>> 6050105438244804e939fa86244baf40ff762b49
 </html>
